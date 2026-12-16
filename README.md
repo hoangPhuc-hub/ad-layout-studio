@@ -1,0 +1,16 @@
+# Ad Layout Studio
+
+[Explore six interactive previews](https://hoangphuc-hub.github.io/ad-layout-studio/) · [See available editions on Whop](https://whop.com/ad-layout-studio/products/)
+
+These previews use fixed examples. You can explore the results without uploading a file. The full editors, file readers and export tools are distributed separately on Whop.
+
+| Preview | What to look for |
+| --- | --- |
+| [Ad Layout Kit 4.0](https://hoangphuc-hub.github.io/ad-layout-studio/#posters) | Compare three crops of one café photo. |
+| [Client Quote Desk](https://hoangphuc-hub.github.io/ad-layout-studio/#quotes) | Toggle an extra section to see the 30% deposit change. |
+| [Order CSV Clean Kit](https://hoangphuc-hub.github.io/ad-layout-studio/#orders) | Find a swapped item hidden behind an unchanged total. |
+| [Invoice Check](https://hoangphuc-hub.github.io/ad-layout-studio/#invoices) | Review two payments against a single invoice. |
+| [Subtitle QA Desk](https://hoangphuc-hub.github.io/ad-layout-studio/#subtitles) | See what changes when you relax the reading speed limit. |
+| [Supplier Price Guard](https://hoangphuc-hub.github.io/ad-layout-studio/#prices) | Catch a tenfold price change before importing a catalog. |
+
+The full editions run offline in desktop Chrome. The examples are simulated. The [café photo by Edward](https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg) is CC0. Development included AI assistance.
