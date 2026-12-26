@@ -13,4 +13,4 @@ These previews use fixed examples. You can explore the results without uploading
 | [Subtitle QA Desk](https://hoangphuc-hub.github.io/ad-layout-studio/#subtitles) | See what changes when you relax the reading speed limit. |
 | [Supplier Price Guard](https://hoangphuc-hub.github.io/ad-layout-studio/#prices) | Catch a tenfold price change before importing a catalog. |
 
-The full editions run offline in desktop Chrome. The examples are simulated. The [café photo by Edward](https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg) is CC0. Development included AI assistance.
+The full editions run offline in desktop Chrome. The examples are simulated. The [café photo by Edward](https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg) is CC0.
