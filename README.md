@@ -17,4 +17,4 @@ The full editions run offline in desktop Chrome. The examples are simulated. The
 
 ## Sổ Quầy
 
-[Xem 10 báo cáo mẫu cho shop online](https://hoangphuc-hub.github.io/ad-layout-studio/so-quay/) · Ảnh chụp với dữ liệu giả lập.
+[Xem 10 báo cáo mẫu cho shop online](https://hoangphuc-hub.github.io/ad-layout-studio/so-quay/) · Ảnh chụp với dữ liệu giả lập. [Mua bản đầy đủ trên Payhip](https://payhip.com/b/82FHP).
