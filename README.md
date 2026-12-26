@@ -14,3 +14,7 @@ These previews use fixed examples. You can explore the results without uploading
 | [Supplier Price Guard](https://hoangphuc-hub.github.io/ad-layout-studio/#prices) | Catch a tenfold price change before importing a catalog. |
 
 The full editions run offline in desktop Chrome. The examples are simulated. The [café photo by Edward](https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg) is CC0.
+
+## Sổ Quầy
+
+[Xem 10 báo cáo mẫu cho shop online](https://hoangphuc-hub.github.io/ad-layout-studio/so-quay/) · Ảnh chụp với dữ liệu giả lập.
