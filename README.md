@@ -1,5 +1,8 @@
 # Ad Layout Studio
 
+**[Sổ Quầy 1.2 · Xem ảnh 13 công cụ cho shop Việt](https://hoangphuc-hub.github.io/ad-layout-studio/so-quay/)**
+Dò tiền COD, tính số thùng cần nhập và tách công nợ quá hạn. [Xem ba báo cáo mới](https://hoangphuc-hub.github.io/ad-layout-studio/so-quay/ban-1-2/) · [Mua bản đầy đủ trên Payhip](https://payhip.com/b/82FHP)
+
 [Explore six interactive previews](https://hoangphuc-hub.github.io/ad-layout-studio/) · [See available editions on Whop](https://whop.com/ad-layout-studio/products/)
 
 These previews use fixed examples. You can explore the results without uploading a file. The full editors, file readers and export tools are distributed separately on Whop.
