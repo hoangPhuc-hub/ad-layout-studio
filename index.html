@@ -2,8 +2,8 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore six fixed samples for posters, client quotes, order checks, invoices, subtitles and retail pricing.">
-<title>Ad Layout Studio · Six offline tool previews</title>
+<meta name="description" content="Preview six business tools, Vietnamese audio transcription and editing, and Sổ Quầy for online shops. See sample results before buying.">
+<title>Ad Layout Studio · Shop, design and audio previews</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#123e34;--accent:#ff6239;--line:#bccdc7;--paper:#f9fbf8}
@@ -49,14 +49,19 @@ td b{display:block;white-space:nowrap}
 summary{cursor:pointer;font-weight:bold;padding:1rem 0;text-decoration:underline;text-underline-offset:.22em}
 summary:focus-visible{outline:3px solid #117bff}
 footer{padding:2rem 0;font-size:.92rem}
+.voice{font-family:"Avenir Next","Segoe UI",sans-serif}
+.voice h2{font:600 clamp(2.2rem,4.5vw,3.7rem)/1.14 "Avenir Next","Segoe UI",sans-serif;letter-spacing:-.04em;text-wrap:balance}
+.voice img{width:100%;height:auto;border-radius:12px;cursor:zoom-in}
+.voice figcaption{background:transparent;color:inherit;font-size:.92rem}
+.voice figure a{display:block}
 @media(prefers-reduced-motion:no-preference){img,article{animation:arrive .48s ease-out}@keyframes arrive{from{transform:translateY(10px);opacity:.5}}}
 @media(max-width:800px){section{grid-template-columns:1fr;gap:2rem}header,footer{flex-wrap:wrap}header{gap:.8rem}.mat{height:clamp(340px,91vw,480px);padding:1.1rem}button{font-size:.9rem;padding:.65rem .45rem}figcaption{padding:.55rem .2rem}nav{font-size:.95rem}.line{gap:.4rem;font-size:1rem}h1{font-size:clamp(3rem,12vw,4.7rem)}}
 </style>
-<header><div class="brand">Ad Layout Studio</div><nav><a href="#posters">Posters</a><a href="#quotes">Quotes</a><a href="#orders">Orders</a><a href="#invoices">Invoices</a><a href="#subtitles">Subtitles</a><a href="#prices">Prices</a><a lang="vi" href="so-quay/">Sổ Quầy · 13 công cụ ↗</a></nav></header>
+<header><div class="brand">Ad Layout Studio</div><nav><a href="#posters">Posters</a><a href="#quotes">Quotes</a><a href="#orders">Orders</a><a href="#invoices">Invoices</a><a href="#subtitles">Subtitles</a><a href="#prices">Prices</a><a lang="vi" href="#loi-tho">Chép âm</a><a lang="vi" href="#soat-loi">Soát lời</a><a lang="vi" href="so-quay/">Sổ Quầy · 13 công cụ ↗</a></nav></header>
 <main>
 <section id="posters">
 <div>
-<div class="tag">Ad Layout Kit 4.0 · Preview</div>
+<div class="tag">Ad Layout Kit 4.1.1 · Preview</div>
 <h1>One photo.<br>Seven sizes.</h1>
 <p>Switch between three sample posters from the same café shoot. In the full editor, choose from 36 layouts, adjust each crop and export PNGs or a JPG proof.</p>
 <a class="buy" href="https://whop.com/ad-layout-studio/ad-layout-kit-4-0-offline-poster-editor/">Get the editor on Whop · $19</a>
@@ -128,7 +133,7 @@ footer{padding:2rem 0;font-size:.92rem}
 <div><div class="tag">Invoice Check</div>
 <h2>It adds up. Is it settled?</h2>
 <p>Two payments share one reference. See why a matching total still calls for a closer look.</p>
-<a class="buy" href="https://whop.com/ad-layout-studio/products/">Check availability on Whop</a></div>
+<a class="buy" href="https://whop.com/ad-layout-studio/invoice-check-offline-csv-reconciliation/">Get Invoice Check on Whop · $19</a></div>
 <article><div class="tag">Simulated records · USD</div>
 <h3>Invoice 004</h3>
 <div class="line">Billed · record 6 <b>$150.00</b></div>
@@ -141,7 +146,7 @@ footer{padding:2rem 0;font-size:.92rem}
 <div><div class="tag">Subtitle QA Desk</div>
 <h2>Can you read it in time?</h2>
 <p>Cue 31 shows 42 characters in two seconds. Change the reading limit and see which issue remains.</p>
-<a class="buy" href="https://whop.com/ad-layout-studio/products/">Check availability on Whop</a></div>
+<a class="buy" href="https://whop.com/ad-layout-studio/subtitle-qa-desk-check-srt-and-webvtt-before-delivery/">Get Subtitle QA on Whop · $9</a></div>
 <article><div class="tag">Sample SRT · 32 cues</div><h3>Before the final cut</h3>
 <label class="line"><span><input type="checkbox" id="speed">Raise limit from 20 to 21 characters per second</span></label>
 <div aria-live="polite"><div class="line">Cue 31 <b id="reading">Too fast</b></div><div class="line">Cues with issues <b id="issues">10</b></div></div>
@@ -152,11 +157,31 @@ footer{padding:2rem 0;font-size:.92rem}
 <div><div class="tag">Supplier Price Guard</div>
 <h2>A $100 mug?</h2>
 <p>Compare two retail prices for the same item. The row looks valid on its own. Last week’s catalog tells a different story.</p>
-<a class="buy" href="https://whop.com/ad-layout-studio/products/">Check availability on Whop</a></div>
+<a class="buy" href="https://whop.com/ad-layout-studio/price-guard-review-shopify-csv-price-changes-by-sku/">Get Price Guard on Whop · $15</a></div>
 <article><div class="tag">Sample catalog · SKU-100</div>
 <h3>Blue studio mug</h3>
 <div class="line">Previous retail <b>$10.00</b></div><div class="line">Proposed retail <b>$100.00</b></div>
 <details><summary>Review the change</summary><strong class="due">10× the previous price</strong><p>The sample alert threshold is 2×. Check record 2 in each file and confirm the intended price before importing. The review report is for reading only.</p></details></article>
+</section></div>
+<section class="voice" id="loi-tho" lang="vi">
+<div><div class="tag">Lời Thô · Có bản ghi</div>
+<h2>Chỗ này nói “ừm” hay chỉ ngập ngừng?</h2>
+<p>Trong bản mẫu, Lời Thô đánh dấu một tiếng cười ở giây thứ 7. Bạn có thể nghe lặp, sửa câu và chọn có chèn nhãn hay không trước khi xuất TXT hoặc SRT.</p>
+<a class="buy" href="https://payhip.com/b/Gf9ln">Xem Lời Thô trên Payhip ↗</a>
+<small>Đã thử trên Mac Intel với Python 3.12. Cần mạng để cài lần đầu và khoảng 2 GB trống. Mỗi tệp tối đa 15 phút và 80 MiB. Hãy nghe lại để xác nhận gợi ý.</small>
+<p>Đã có bản chép? <a href="#soat-loi">Xem cách soát từng câu</a>.</p></div>
+<figure><a href="loi-tho.webp"><img src="loi-tho.webp" loading="lazy" width="1440" height="930" alt="Phóng to ảnh Lời Thô với sóng âm, từ đệm và mốc cười nhẹ ở giây 7,2"></a>
+<figcaption>Bản ghi mẫu · Chọn ảnh để phóng to</figcaption></figure>
+</section>
+<div class="band"><section class="voice" id="soat-loi" lang="vi">
+<div><div class="tag">Soát Lời · Có bản chép</div>
+<h2>Giữ tiếng “ừm”, sửa lỗi chính tả.</h2>
+<p>Trong chín câu mẫu, có tám gợi ý cần xem lại. Bạn quyết định giữ lời nói tự nhiên hay sửa từng cụm. Ghép bản ghi để nghe đúng đoạn, rồi xuất TXT, SRT hoặc WebVTT.</p>
+<a class="buy" href="https://payhip.com/b/LwcFl">Xem Soát Lời trên Payhip ↗</a>
+<small>Mở bằng Chrome trên máy tính. Dùng ngoại tuyến với bản chép có sẵn. Nếu mới có âm thanh, hãy bắt đầu bằng <a href="#loi-tho">Lời Thô</a>. Hai công cụ được bán riêng.</small>
+<p><a href="mailto:dangphuc7705@gmail.com?subject=H%E1%BB%8Fi%20v%E1%BB%81%20c%C3%B4ng%20c%E1%BB%A5%20ch%C3%A9p%20l%E1%BB%9Di">Hỏi Phúc về định dạng tệp</a></p></div>
+<figure><a href="soat-loi.webp"><img src="soat-loi.webp" loading="lazy" width="1440" height="930" alt="Phóng to ảnh Soát Lời đang gợi ý sửa cụm từ đầu tiên thành xử lý"></a>
+<figcaption>Ví dụ soát chính tả · Chọn ảnh để phóng to</figcaption></figure>
 </section></div>
 </main>
 <footer><span>Fixed samples only. No file uploads or exports. <a href="https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg">Café photo by Edward</a> · CC0</span></footer>
